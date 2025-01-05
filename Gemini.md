@@ -1,4 +1,10 @@
+# Improve Customer Experience: Potential Solution
+
 Revised Scenario and Use Case with Generative AI for Innovative Bank Customer Support
+
+## Scenario
+
+Innovative Bank faces challenges in providing personalized and efficient customer support. Traditional customer service channels rely on a call-based system with scripted responses, leading to delays and frustration for customers. The bank struggles to handle the high volume of inquiries, resulting in increased waiting times and customer dissatisfaction, leading some to switch to competitors.
 
 ## Objectives
 
