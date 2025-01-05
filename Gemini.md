@@ -100,9 +100,9 @@ Customer calls with a complex question about international wire transfer fees.
 
 Generative AI
 
-Understands the complexity and routes the call to a qualified agent.
+* Understands the complexity and routes the call to a qualified agent.
 
-Provides the agent with relevant information about international wire transfers and fees.
+* Provides the agent with relevant information about international wire transfers and fees.
 
 Agent leverages AI suggestions to answer the customer's question thoroughly and efficiently.
 
